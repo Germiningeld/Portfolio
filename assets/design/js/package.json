@@ -1,0 +1,16 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "scripts": {
+    "build:sass": "sass sass/main.sass css/main.css",
+    "build:presentation": "sass sass/presentation.sass presentation.css",
+    "sass:watch": "sass sass/main.sass css/main.css --watch",
+    "serve": "live-server --port=3000 --open=/",
+    "dev": "concurrently \"npm run sass:watch\" \"npm run serve\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "live-server": "^1.2.2",
+    "sass": "^1.77.0"
+  }
+}

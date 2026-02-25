@@ -1,0 +1,88 @@
+// Hero — первый экран, mobile first
+
+.hero
+  background: linear-gradient(135deg, #0d1117 0%, #161b22 50%, #21262d 100%)
+  position: relative
+
+.hero::before
+  content: ''
+  position: absolute
+  top: 0
+  left: 0
+  right: 0
+  bottom: 0
+  background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(88, 166, 255, 0.15), transparent)
+  pointer-events: none
+
+.hero .container
+  position: relative
+  z-index: 1
+
+.hero__title-wrap
+  position: relative
+
+@media (min-width: 992px)
+  .hero__title-wrap
+    padding-left: 2rem
+  .hero__title-wrap::before
+    content: ''
+    position: absolute
+    left: 0
+    top: 0
+    bottom: 0
+    width: 4px
+    background: rgba(255, 255, 255, 0.8)
+    border-radius: 2px
+
+.hero-avatar
+  width: 140px
+  height: 140px
+  border: 3px solid rgba(88, 166, 255, 0.3)
+
+@media (min-width: 992px)
+  .hero-avatar
+    width: 200px
+    height: 200px
+
+// Внизу слайда, выровняно по h1 (левая граница контентной области)
+.hero-bottom-text
+  position: absolute
+  bottom: 2rem
+  left: 0.75rem
+  z-index: 2
+
+@media (min-width: 992px)
+  .hero-bottom-text
+    left: calc((100vw - 960px) / 2 + 0.75rem)
+
+.hero-scroll
+  position: absolute
+  bottom: 2rem
+  left: 50%
+  transform: translateX(-50%)
+  font-size: 1.5rem
+  animation: bounce 2s infinite
+
+.hero-scroll a
+  text-decoration: none
+
+@keyframes bounce
+  0%, 20%, 50%, 80%, 100%
+    transform: translateX(-50%) translateY(0)
+  40%
+    transform: translateX(-50%) translateY(-8px)
+  60%
+    transform: translateX(-50%) translateY(-4px)
+
+// Hero CTA: белая обводка и текст, при наведении белый фон и чёрный текст, без движения
+.btn-hero
+  background: transparent
+  border: 2px solid #fff
+  color: #fff
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s
+
+.btn-hero:hover
+  background: #fff
+  border-color: #fff
+  color: #000
+  transform: none

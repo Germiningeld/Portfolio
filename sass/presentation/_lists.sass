@@ -1,0 +1,87 @@
+// Presentation: lists (check, numbered, features, cta)
+@use 'variables' as *
+
+.list
+  margin: 0
+  padding: 0
+  list-style: none
+
+.list--check
+  li
+    padding-left: 1.5em
+    position: relative
+    margin-bottom: 0.5em
+
+    &::before
+      content: ''
+      position: absolute
+      left: 0
+      top: 0.45em
+      width: 0.5em
+      height: 0.5em
+      background: $color-accent
+      border-radius: 50%
+
+.list--numbered
+  counter-reset: step
+  padding-left: 0
+
+  li
+    position: relative
+    padding-left: 2em
+    margin-bottom: 0.4em
+    counter-increment: step
+
+    &::before
+      content: counter(step)
+      position: absolute
+      left: 0
+      font-weight: 600
+      font-size: 0.9em
+      color: $color-accent
+
+.list--features
+  li
+    padding-left: 1.5em
+    position: relative
+    margin-bottom: 0.6em
+
+    &::before
+      content: ''
+      position: absolute
+      left: 0
+      top: 0.55em
+      width: 6px
+      height: 6px
+      background: $color-accent
+      border-radius: 2px
+
+.list--cta
+  text-align: center
+  font-size: 1.05rem
+  color: $color-text-muted
+
+  li
+    margin-bottom: 0.35em
+
+.list ul,
+.list ol
+  margin: 0.5em 0 0 1em
+  padding: 0
+
+  li
+    margin-bottom: 0.25em
+
+.list ul
+  list-style: disc
+
+.list ol
+  list-style: decimal
+
+.case-card ul,
+.case-card ol
+  margin: 0.35em 0 0 1.25em
+  padding: 0
+
+  li
+    margin-bottom: 0.2em

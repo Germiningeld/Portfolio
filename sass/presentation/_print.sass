@@ -1,0 +1,51 @@
+// Presentation: print → PDF (one slide per page)
+@use 'variables' as *
+
+@media print
+  .presentation
+    background: #fff
+    padding: 0
+
+  .slide
+    max-width: none
+    width: 100%
+    min-height: 0
+    height: $print-slide-height
+    max-height: $print-slide-height
+    margin: 0 !important
+    border-radius: 0
+    box-shadow: none
+    page-break-after: always
+    page-break-inside: avoid
+
+  .slide:last-child
+    page-break-after: auto
+
+  .slide__inner
+    padding: 24px 32px
+    height: 100%
+    box-sizing: border-box
+    display: flex
+    flex-direction: column
+    justify-content: flex-start
+
+  .slide--title .slide__inner,
+  .slide--cta .slide__inner
+    justify-content: center
+
+  // Ensure contrast and no background bleed
+  .card
+    box-shadow: none
+    border: 1px solid #e5e7eb
+
+  .case-result
+    print-color-adjust: exact
+    -webkit-print-color-adjust: exact
+
+  body
+    print-color-adjust: exact
+    -webkit-print-color-adjust: exact
+
+@page
+  size: A4 landscape
+  margin: 0

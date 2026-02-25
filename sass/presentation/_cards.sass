@@ -1,0 +1,80 @@
+// Presentation: service cards, case cards, results, QR placeholder
+@use 'variables' as *
+
+.cards
+  display: grid
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr))
+  gap: 14px
+  margin-top: 0.75em
+
+.card
+  background: $color-card-bg
+  border: 1px solid $color-border
+  border-radius: $radius-md
+  padding: 1rem
+  box-shadow: $shadow-card
+  transition: border-color 0.2s, box-shadow 0.2s
+
+  &:hover
+    border-color: $color-accent-light
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.08)
+
+.card__icon
+  display: inline-flex
+  align-items: center
+  justify-content: center
+  width: 36px
+  height: 36px
+  background: $color-accent-light
+  color: $color-accent
+  border-radius: $radius-sm
+  font-size: 1.1rem
+  margin-bottom: 0.5em
+
+// Case blocks
+.case-card
+  background: $color-card-bg
+  border-left: 4px solid $color-accent
+  border-radius: 0 $radius-sm $radius-sm 0
+  padding: 0.75rem 1rem
+  margin-bottom: 0.75em
+  box-shadow: $shadow-card
+
+  p
+    margin: 0
+    font-size: 0.9rem
+    color: $color-text
+    line-height: 1.5
+
+.case-results
+  display: flex
+  flex-wrap: wrap
+  gap: 0.5em
+  margin-top: 0.75em
+
+.case-result
+  font-size: 0.85rem
+  color: $color-text-muted
+  background: $color-accent-light
+  color: $color-accent-dark
+  padding: 0.4em 0.75em
+  border-radius: $radius-sm
+  flex: 1 1 auto
+  min-width: 0
+
+// QR placeholder
+.qr-placeholder
+  margin-top: 1.5em
+  width: 120px
+  height: 120px
+  margin-left: auto
+  margin-right: auto
+  border: 2px dashed $color-border
+  border-radius: $radius-md
+  display: flex
+  align-items: center
+  justify-content: center
+  color: $color-text-muted
+  font-size: 0.75rem
+  text-align: center
+  padding: 0.5em

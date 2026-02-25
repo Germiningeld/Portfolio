@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио | IT Разработчик</title>
+  <meta name="description" content="Портфолио IT-разработчика: проекты, навыки, контакты">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="/assets/design/css/main.min.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <!-- Navbar: по всей ширине, прозрачный фон на первом экране, меню по центру -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3 navbar--transparent" id="mainNav">
+    <div class="container-fluid navbar__inner px-4">
+      <div class="navbar__side navbar__side--left d-none d-lg-flex flex-grow-1 align-items-center">
+        <a class="navbar-brand fw-bold mb-0" href="#hero">Portfolio</a>
+      </div>
+      <a class="navbar-brand fw-bold d-lg-none" href="#hero">Portfolio</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse navbar-collapse--center" id="navbarNav">
+        <ul class="navbar-nav gap-2 gap-lg-4">
+          <li class="nav-item"><a class="nav-link" href="#about">Обо мне</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Услуги</a></li>
+          <li class="nav-item"><a class="nav-link" href="#case1">Проекты</a></li>
+          <li class="nav-item"><a class="nav-link" href="#why">Почему я</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="navbar__side d-none d-lg-flex flex-grow-1"></div>
+    </div>
+  </nav>
+
+  <!-- Индикаторы секций справа (триггеры слайдов) -->
+  <nav class="section-indicators d-none d-lg-flex align-items-center" aria-label="Секции">
+    <a href="#hero" class="section-indicators__item active" data-section="hero" title="Главная"></a>
+    <a href="#about" class="section-indicators__item" data-section="about" title="Обо мне"></a>
+    <a href="#skills" class="section-indicators__item" data-section="skills" title="Услуги"></a>
+    <a href="#case1" class="section-indicators__item" data-section="case1" title="Кейс 1"></a>
+    <a href="#case2" class="section-indicators__item" data-section="case2" title="Кейс 2"></a>
+    <a href="#case3" class="section-indicators__item" data-section="case3" title="Кейс 3"></a>
+    <a href="#why" class="section-indicators__item" data-section="why" title="Почему я"></a>
+    <a href="#contact" class="section-indicators__item" data-section="contact" title="Контакты"></a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="section--slide hero d-flex align-items-center min-vh-100 py-5" id="hero">
+    <div class="container py-5 position-relative">
+      <div class="row align-items-center g-4">
+      <div class="col-12 col-lg-7 text-center text-lg-start">
+        <div class="hero__title-wrap">
+            <h1 class="display-4 fw-bold text-white mb-3">Кауров Сергей</h1>
+            <p class="lead text-white">AI-разработчик | Автоматизация бизнес-процессов</p>
+        </div>
+        <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start" >
+        <a href="#contact" class="btn btn-hero btn-lg px-5 rounded-pill mt-5">Контакты</a>
+        </div>
+      </div>
+      <div class="col-12 col-lg-5 d-flex justify-content-center">
+        <div class="hero-avatar rounded-circle bg-primary bg-opacity-25 d-flex align-items-center justify-content-center">
+        <i class="bi bi-code-slash display-1 text-primary"></i>
+        </div>
+      </div>
+      </div>
+    </div>
+    
+    <div class="hero-scroll">
+      <a href="#about" class="text-white text-opacity-75"><i class="bi bi-chevron-double-down"></i></a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section--slide py-5 bg-dark bg-opacity-50" id="about">
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10">
+          <h2 class="display-6 fw-bold text-white text-center mb-4">Обо мне</h2>
+
+          <h3 class="text-white about__subheading mb-2 mt-5">Чем полезен вашему бизнесу:</h3>
+          <ul class="list-dash text-white text-opacity-75">
+            <li class="mb-2"><strong class="text-white">Автоматизирую рутину</strong> — боты берут на себя квалификацию
+              лидов, обработку резюме, постинг контента</li>
+            <li class="mb-2"><strong class="text-white">Быстрый результат</strong> — MVP за 1–2 недели, вы видите эффект
+              до масштабных вложений</li>
+            <li class="mb-2"><strong class="text-white">Безопасная работа с данными</strong> — соблюдаю 152-ФЗ,
+              развёртываю решения в РФ-сегменте</li>
+          </ul>
+
+          <h3 class="text-white about__subheading mb-2 mt-5">Мой подход:</h3>
+          <ul class="list-dash text-white text-opacity-75">
+            <li class="mb-2"><strong class="text-white">Анализирую задачу</strong> → показываю, где ИИ сэкономит время и
+              деньги</li>
+            <li class="mb-2"><strong class="text-white">Подбираю оптимальный стек</strong>: LLM, API, интеграции</li>
+            <li class="mb-2"><strong class="text-white">Делаю работающий прототип → тестируем → масштабируем</strong>
+            </li>
+          </ul>
+
+          <h3 class="text-white about__subheading mb-2 mt-5">Технологии:</h3>
+          <p class="text-white text-opacity-75 mb-0">Python · LangChain · n8n · OpenAI / Claude / Gemini · Yandex Cloud
+            · Telegram Bot API · AmoCRM</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section class="section--slide py-5" id="skills">
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+          <h2 class="display-6 fw-bold text-white text-center mb-5">Услуги</h2>
+          <div class="services-text">
+            <p class="mb-4"><strong class="text-white">AI-боты для Telegram / CRM / сайтов</strong><br>
+              <span class="text-white text-opacity-75">Квалификация лидов, поддержка клиентов, HR-автоматизация.</span>
+            </p>
+            <p class="mb-4"><strong class="text-white">Бизнес-автоматизации</strong><br>
+              <span class="text-white text-opacity-75">Скоринг резюме, анализ интервью, заказ у поставщиков.</span>
+            </p>
+            <p class="mb-4"><strong class="text-white">Контент-конвейеры</strong><br>
+              <span class="text-white text-opacity-75">Генерация, рерайт, постинг без участия человека.</span>
+            </p>
+            <p class="mb-4"><strong class="text-white">Анализ данных</strong><br>
+              <span class="text-white text-opacity-75">Обработка речи, текста, изображений (с соблюдением 152-ФЗ).</span>
+            </p>
+            <p class="mb-0"><strong class="text-white">AI-аудит процессов</strong><br>
+              <span class="text-white text-opacity-75">Оценка и рекомендации по внедрению нейросетей.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Кейс 1 -->
+  <section class="section--slide py-5 bg-dark bg-opacity-50 case-slide" id="case1">
+    <div class="container py-5">
+      <div class="row align-items-top g-4 g-lg-5">
+        <div class="col-12 col-lg-5">
+          <div class="case__image-wrap rounded-4 overflow-hidden">
+            <img src="/assets/design/img/001-alt.png" alt="Кейс 1: AI HR-бот для Telegram" class="case__image" loading="lazy" width="400"
+              height="300">
+          </div>
+        </div>
+        <div class="col-12 col-lg-7">
+          <h2>Кейс 1: AI HR-бот для Telegram</h2>
+          <h3 class="mt-4">Задача</h3>
+          <p class="text-white text-opacity-75 mb-4">Соискатели тратят 20–30 минут на адаптацию резюме под вакансию, но
+            часто не проходят AI-скоринг HR-систем.</p>
+          <h3 class="mt-4">Решение</h3>
+          <p class="text-white text-opacity-75">Telegram-бот, решающий ряд задач:</p>
+            <ul class="list-dash text-white text-opacity-75 small mt-0 mb-0 ps-3">
+              <li>помощь в подготовке резюме</li>
+              <li>парсинг вакансий</li>
+              <li>скоринг кандидатов</li>
+              <li>рассылка подходящих кандидатам предложений</li>
+              <li>адаптация резюме под вакансию</li>
+              <li>подготовка сопроводительного письма</li>
+            </ul>
+          <h3 class="mt-4">Результат</h3>
+          <ul class="list-dash text-white text-opacity-75 small mb-0 ps-3">
+            <li>Оптимизация резюме за 2 минуты</li>
+            <li>+26% к прохождению AI-скоринга</li>
+            <li>Удобный ввод данных: голосовой, текстовый, файловый</li>
+          </ul>
+          <h3 class="mt-4">Стек:</h3>
+          <p class="text-white text-opacity-75 small mb-2">n8n · OpenAI · JavaScript</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Кейс 2 -->
+  <section class="section--slide py-5 bg-dark bg-opacity-50 case-slide" id="case2">
+    <div class="container py-5">
+      <div class="row align-items-top g-4 g-lg-5">
+        <div class="col-12 col-lg-5">
+          <div class="case__image-wrap rounded-4 overflow-hidden">
+            <img src="/assets/design/img/002-alt.png" alt="Кейс 2: Анализ звонков, Yandex Cloud" class="case__image" loading="lazy"
+              width="400" height="300">
+          </div>
+        </div>
+        <div class="col-12 col-lg-7">
+          <h2>Кейс 2: Анализ звонков<br><span class="fs-4">(Yandex Cloud, 152-ФЗ)</span></h2>
+          <h3 class="mt-4">Задача</h3>
+          <p class="text-white text-opacity-75 mb-4">Автоматизировать отчёты по аудио-звонкам с соблюдением 152-ФЗ
+            (данные не покидают РФ).</p>
+          <h3 class="mt-4">Решение</h3>
+          <p class="text-white text-opacity-75 mb-2">Асинхронная система на базе Яндекс.Диска и Яндекс Облака:</p>
+          <ul class="list-dash text-white text-opacity-75 small mb-0 ps-3">
+            <li>мониторинг Диска</li>
+            <li>конвертация в формат WAV</li>
+            <li>загрузка в Object Storage</li>
+            <li>транскрибация (SpeechKit)</li>
+            <li>анализ текста (Yandex GPT)</li>
+            <li>генерация Excel-отчёта</li>
+          </ul>
+          <h3 class="mt-4">Результат</h3>
+          <ul class="list-dash text-white text-opacity-75 small mb-0 ps-3">
+            <li><strong class="text-white">Полная автоматизация</strong> от файла до отчёта</li>
+            <li><strong class="text-white">152-ФЗ</strong>: данные в РФ</li>
+            <li>Надёжность <strong class="text-white">24/7</strong></li>
+          </ul>
+          <h3 class="mt-4"><strong>Стек:</strong></h3>
+          <p class="text-white text-opacity-75 small mb-2">Python · Yandex Disk · Yandex Cloud (SpeechKit, GPT, Object Storage)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Кейс 3 -->
+  <section class="section--slide py-5 bg-dark bg-opacity-50 case-slide" id="case3">
+    <div class="container py-5">
+      <div class="row align-items-top g-4 g-lg-5">
+        <div class="col-12 col-lg-5">
+          <div class="case__image-wrap rounded-4 overflow-hidden">
+            <img src="/assets/design/img/003-alt.png" alt="Кейс 3: Омниканальный бот для аренды, AmoCRM" class="case__image" loading="lazy"
+              width="400" height="300">
+          </div>
+        </div>
+        <div class="col-12 col-lg-7">
+          <h2>Кейс 3: Омниканальный бот для аренды<br><span class="fs-4">(AmoCRM)</span></h2>
+          <h3 class="mt-4">Задача</h3>
+          <p class="text-white text-opacity-75 mb-4">Объединить запросы из Telegram, WhatsApp и сайта, сохраняя историю
+            в CRM и передавая менеджерам только квалифицированных лидов.</p>
+          <h3 class="mt-4">Решение</h3>
+          <p class="text-white text-opacity-75 mb-2">Интеграция чат-бота первичного взаимодействия с AmoCRM через Albato:</p>
+          <ul class="list-dash text-white text-opacity-75 small mb-0 ps-3">
+            <li>точка входа через Telegram, WhatsApp и сайт</li>
+            <li>ботом квалифицирует лиды и получает контакт</li>
+            <li>менеджер получает горячие контакты</li>
+            <li>все диалоги сохраняются в CRM</li>
+          </ul>
+          <h3 class="mt-4">Результат</h3>
+          <ul class="list-dash text-white text-opacity-75 small mb-0 ps-3">
+            <li><strong class="text-white">Реакция 24/7</strong> без менеджера</li>
+            <li>Менеджеры работают только с «тёплыми» лидами</li>
+            <li><strong class="text-white">История диалога</strong> в CRM</li>
+          </ul>
+          <h3 class="mt-4">Стек</h3>
+          <p class="text-white text-opacity-75 small mb-2">ChatGPT · Albato · AmoCRM · Telegram Bot API · Wazzap</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Почему работают со мной -->
+  <section class="section--slide py-5 bg-dark bg-opacity-50" id="why">
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10">
+          <h2 class="display-6 fw-bold text-white text-center mb-5">Почему работают со мной</h2>
+          <ul class="list-dash text-white text-opacity-75 ps-3 mb-0">
+            <li class="mb-3"><strong class="text-white">Фокус на результат</strong> — показываю экономию времени и денег
+              на конкретных примерах</li>
+            <li class="mb-3"><strong class="text-white">Быстрый старт</strong> — MVP за 1–2 недели, не месяцы разработки
+            </li>
+            <li class="mb-3"><strong class="text-white">Гибкий стек</strong> — подбираю инструменты под задачу, а не под
+              шаблон</li>
+            <li class="mb-3"><strong class="text-white">Безопасность</strong> — работа с персональными данными по 152-ФЗ
+            </li>
+            <li class="mb-0"><strong class="text-white">Масштабируемость</strong> — решения растут вместе с вашим
+              бизнесом</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section class="section--slide py-5" id="contact">
+    <div class="container py-5 d-flex flex-column align-items-center">
+      <h2 class="display-6 fw-bold text-white text-center mb-4">Давайте автоматизируем ваш бизнес!</h2>
+      <div class="">
+        <p class="text-center text-white lead mt-5 mb-4"></i>Напишите мне в Telegram: <a
+            href="https://t.me/germiningeld" target="_blank" rel="noopener" class="text-primary-">@germiningeld</a>
+        </p>
+        <ul class="list-dash text-white list-unstyled mb-4">
+          <li class="mb-2">Обсудим вашу задачу</li>
+          <li class="mb-2">Оценю сроки и эффект</li>
+          <li class="mb-2">Предложу решение под ваш бюджет</li>
+        </ul>
+      </div>
+
+      <div class="d-flex flex-column align-items-center mt-5 mb-4">
+        <img src="/assets/design/img/qr.svg" alt="QR-код на Telegram" class="contact-qr" width="240" height="240">
+        <span class="text-white text-opacity-75 small mt-2">Отсканируйте для перехода в Telegram</span>
+      </div>
+    </div>
+  </section>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (function () {
+      // CSS Scroll Snap: скролл нативный, браузер сам прилипает к секциям (scroll-snap-type на html).
+      // Скрипт только обновляет активный индикатор и обрабатывает клики по якорям/индикаторам.
+      var slides = document.querySelectorAll('.section--slide');
+      if (!slides.length) return;
+
+      function getCurrentIndex() {
+        var vh = window.innerHeight * 0.5;
+        var current = 0;
+        for (var i = 0; i < slides.length; i++) {
+          if (slides[i].getBoundingClientRect().top <= vh) current = i;
+        }
+        return current;
+      }
+
+      function updateIndicators() {
+        var idx = getCurrentIndex();
+        document.querySelectorAll('.section-indicators__item').forEach(function (ind, i) {
+          ind.classList.toggle('active', i === idx);
+        });
+      }
+
+      document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+        anchor.addEventListener('click', function (e) {
+          var href = this.getAttribute('href');
+          if (href === '#') return;
+          e.preventDefault();
+          var target = document.querySelector(href);
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      document.querySelectorAll('.section-indicators__item').forEach(function (ind) {
+        ind.addEventListener('click', function (e) {
+          e.preventDefault();
+          var href = this.getAttribute('href');
+          var target = href && href !== '#' ? document.querySelector(href) : null;
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      window.addEventListener('scroll', function () {
+        document.getElementById('mainNav').classList.toggle('navbar-scrolled', (window.pageYOffset || document.documentElement.scrollTop) > 50);
+        updateIndicators();
+      });
+      window.addEventListener('resize', updateIndicators);
+      updateIndicators();
+    })();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+// Presentation: slide layout (screen + print)
+@use 'variables' as *
+
+.presentation
+  background: $color-bg
+  min-height: 100vh
+  padding: 2rem 1rem
+
+.slide
+  max-width: $slide-width
+  margin: 0 auto 2rem
+  background: $color-bg-slide
+  border-radius: $radius-lg
+  box-shadow: $shadow-slide
+  overflow: hidden
+  min-height: $slide-height
+  display: flex
+  flex-direction: column
+  justify-content: center
+
+.slide__inner
+  padding: $slide-padding
+
+.slide--title
+  text-align: center
+
+  .slide__inner
+    display: flex
+    flex-direction: column
+    align-items: center
+
+  .slide__lead
+    text-align: center
+
+.slide--about
+  .slide__subheading + .list,
+  .slide__subheading + .tech-stack
+    margin-top: 0.25em
+
+.slide--services
+  .cards
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr))
+
+.slide--cta
+  text-align: center
+
+  .slide__inner
+    display: flex
+    flex-direction: column
+    align-items: center
+
+  .list--cta
+    list-style: none
+    padding: 0
+
+// Responsive: smaller padding on narrow viewports
+@media (max-width: 640px)
+  .slide__inner
+    padding: 28px 24px
+
+  .cards
+    grid-template-columns: 1fr !important
